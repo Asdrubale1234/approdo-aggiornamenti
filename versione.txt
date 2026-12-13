@@ -1,3 +1,3 @@
-versione=5
-file=approdo-5.bin
-sha256=dc773ccbc46ffb3632c2be279f4ede8f0e2679dbf1a465d3810a0158905138c5
+versione=6
+file=approdo-6.bin
+sha256=1a96b16fef2561e5b79afbabdb9e2298e494ad7525f672cdcb9da6f240ad1fe2
